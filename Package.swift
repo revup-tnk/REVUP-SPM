@@ -12,11 +12,11 @@ let package = Package(
             targets: ["REVUPTarget"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/revup-tnk/REVUPLuckyEvent-SPM.git", exact: "1.2.2"),
+        .package(url: "https://github.com/revup-tnk/REVUPLuckyEvent-SPM.git", exact: "1.2.3"),
         .package(url: "https://github.com/revup-tnk/REVUPMediaAdManager-SPM.git", exact: "1.2.0"),
         .package(url: "https://github.com/revup-tnk/REVUPMediaAdMob-SPM.git", exact: "1.2.0"),
         .package(url: "https://github.com/revup-tnk/REVUPMediaChartBoost-SPM.git", exact: "1.2.0"),
-        .package(url: "https://github.com/revup-tnk/REVUPMediaMobVista-SPM.git", exact: "1.2.0"),
+        .package(url: "https://github.com/revup-tnk/REVUPMediaMobVista-SPM.git", exact: "1.2.3"),
         .package(url: "https://github.com/revup-tnk/REVUPMediaPangle-SPM.git", exact: "1.2.0"),
         .package(url: "https://github.com/revup-tnk/REVUPMediaTnkPub-SPM.git", exact: "1.2.1"),
         .package(url: "https://github.com/revup-tnk/REVUPMediaVungle-SPM.git", exact: "1.2.0"),
@@ -75,8 +75,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "REVUP",
-            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.2/REVUP.zip",
-            checksum: "dce2f110fddcffb896a5551a41006a32ff17a8ac07e53d01eaa2dbbed689d640"
+            url: "https://github.com/revup-tnk/REVUP-iOS-SDK/releases/download/1.2.3/REVUP.zip",
+            checksum: "ed1723036b0e4a6e4332e4bad376ba914e9e5850269e254b234158248bdbe614"
         ),
     ]
 )
